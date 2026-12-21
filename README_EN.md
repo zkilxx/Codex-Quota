@@ -9,7 +9,7 @@
 <h3 align="center">Keep Codex usage, quota, and reset times in the macOS menu bar</h3>
 
 <p align="center">
-  macOS 14+ · SwiftUI · v1.1.1 · Apache-2.0
+  macOS 14+ · SwiftUI · v1.1.1 · MITNC-1.0
 </p>
 
 <p align="center">
@@ -171,4 +171,4 @@ The USD amount is a simulation, not a bill or an actual charge. Version 1.1.1 us
 
 Copyright 2026 zkilxx.
 
-Licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution details.
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). See [NOTICE](NOTICE) for attribution details.

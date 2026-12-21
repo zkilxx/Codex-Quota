@@ -9,7 +9,7 @@
 <h3 align="center">把 Codex 用量、额度和刷新时间留在 macOS 菜单栏</h3>
 
 <p align="center">
-  macOS 14+ · SwiftUI · v1.1.1 · Apache-2.0
+  macOS 14+ · SwiftUI · v1.1.1 · MITNC-1.0
 </p>
 
 <p align="center">
@@ -171,4 +171,4 @@ cd Codex-Quota
 
 Copyright 2026 zkilxx。
 
-本项目依据 [Apache License 2.0](LICENSE) 开源，版权与归属声明见 [NOTICE](NOTICE)。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，版权与归属声明见 [NOTICE](NOTICE)。

@@ -49,7 +49,7 @@ struct AboutView: View {
             VStack(spacing: 0) {
                 informationRow(title: "作者", value: "zkilxx")
                 Divider().opacity(0.25).padding(.leading, 74)
-                informationRow(title: "许可证", value: "Apache-2.0")
+                informationRow(title: "许可证", value: "MITNC-1.0")
                 Divider().opacity(0.25).padding(.leading, 74)
                 informationRow(title: "版权", value: "© 2026 zkilxx")
             }
